@@ -17,26 +17,28 @@ header{
 }
 h1{
     font-size: 55px;
-    color: bisque;    
+    color: bisque;
+    text-align: center;    
 }
-.a{
-    color: white;
-    background-color:lab(46.1% -7.69 -35.33 / 0.741) ;
+.na{
+    color: #810b0b;
+    background-color:lch(10.87% 13.46 248.13 / 0.741) ;
     font-size: 27px;
     border-radius: 35px;
-    position: relative;
-    left: 30px;
     font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    padding: 15px;
+
 }
-.b{
+.na2{
     color: white;
     background-color:oklch(76.274% 0.12965 194.816 / 0.741) ;
     font-size: 27px;
     border-radius: 35px;
-    position: relative;
-    left: 350px;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
-
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    padding: 10px;
+}
 h2{
     color: white;
     font-family: 'Courier New', Courier, monospace;
@@ -44,6 +46,9 @@ h2{
 p{
     color: white;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+div{
+    display:inline-block;
 }
 .img{
     width: 450px;
@@ -55,4 +60,9 @@ p{
     position: relative;
     left: 600px;
     color: white;
+}
+@media screen and (max-width:600px){nav,div{
+    width: 100%;
+}
+    
 }
